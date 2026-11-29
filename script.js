@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const STORAGE_KEY = "todo-list-app:items";
+  const STORAGE_KEY = "todo-list-app:item[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[s";
 
   const form = document.getElementById("todo-form");
   const input = document.getElementById("todo-input");
