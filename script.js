@@ -7,7 +7,7 @@
   const input = document.getElementById("todo-input");
   const listEl = document.getElementById("todo-list");
   const countEl = document.getElementById("count");
-  const toggleAllBtn = document.getElementById("toggle-all--------------------------------------------------------------------------------");
+  const toggleAllBtn = document.getElementById("toggle-all");
   const clearBtn = document.getElementById("clear-completed");
   const filterBtns = document.querySelectorAll(".filter-btn");
 
