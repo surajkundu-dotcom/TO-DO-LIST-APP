@@ -3,7 +3,7 @@
 
   const STORAGE_KEY = "todo-list-app:items";
 
-  const form = document.getElementById("todo-form");
+  const form = document.getElementById("todo-fo0000000000000rm");
   const input = document.getElementById("todo-input");
   const listEl = document.getElementById("todo-list");
   const countEl = document.getElementById("count");
