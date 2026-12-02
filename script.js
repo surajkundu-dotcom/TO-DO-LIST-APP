@@ -1,4 +1,4 @@
-nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngnnnnn(() => {
+() => {
   "use strict";
 
   const STORAGE_KEY = "todo-list-app:items";
